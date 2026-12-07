@@ -91,11 +91,11 @@ export const SelectCustomer: FC<{
               <div
                 className={clsx(
                   'w-[24px] h-[24px] min-w-[24px] rounded-full border-[1.5px] flex justify-center items-center',
-                  selected ? 'border-[#FC69FF]' : 'border-newTextColor/20'
+                  selected ? 'border-brand-soft' : 'border-newTextColor/20'
                 )}
               >
                 {selected && (
-                  <div className="w-[12px] h-[12px] rounded-full bg-[#FC69FF]" />
+                  <div className="w-[12px] h-[12px] rounded-full bg-brand-soft" />
                 )}
               </div>
             </div>

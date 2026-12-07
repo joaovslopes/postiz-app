@@ -20,7 +20,7 @@
     --new-table-border: #2b2b2b;
     --new-table-header: #1e1d1d;
     --new-table-text: #9c9c9c;
-    --new-table-text-focused: #fc69ff;
+    --new-table-text-focused: var(--brand-soft);
     --new-small-strips: #191818;
     --new-big-strips: #161515;
     /* categorical chart slots, in this order (validated on --new-table-header) */
@@ -71,7 +71,7 @@
     --new-table-border: #e7e9eb;
     --new-table-header: #f5f7f9;
     --new-table-text: #777b7f;
-    --new-table-text-focused: #fc69ff;
+    --new-table-text-focused: var(--brand-soft);
     --new-small-strips: #191818;
     --new-big-strips: #f5f7f9;
     /* categorical chart slots, in this order (validated on --new-table-header) */
@@ -168,7 +168,7 @@
     --color-custom42: #32d583;
     --color-custom43: #425379;
     --color-custom44: #283450;
-    --color-custom45: #832ad5;
+    --color-custom45: var(--brand);
     --color-custom46: #658dac;
     --color-custom47: #182034;
     --color-custom48: #080b14;
@@ -238,7 +238,7 @@
     --color-custom42: #32d583;
     --color-custom43: #425379;
     --color-custom44: #283450;
-    --color-custom45: #832ad5;
+    --color-custom45: var(--brand);
     --color-custom46: #658dac;
     --color-custom47: #182034;
     --color-custom48: #fff;

@@ -57,7 +57,7 @@ export const AnalyticsChart: FC<{
     const brandRgb = (
       getComputedStyle(document.documentElement)
         .getPropertyValue('--brand-rgb')
-        .trim() || '97 43 211'
+        .trim() || '30 64 175'
     )
       .split(/\s+/)
       .join(', ');
