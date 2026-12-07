@@ -1,0 +1,15 @@
+// ============================================================
+//  CORES DA MARCA — edite somente aqui para mudar o sistema todo
+//  Use os 3 números R G B (sem vírgula). Ex.: #612bd3 = 97 43 211
+// ============================================================
+:root {
+  --brand-rgb: 97 43 211;        // cor principal (botões, links, destaques)
+  --brand-light-rgb: 114 54 241; // variação mais clara (hover)
+  --brand-soft-rgb: 129 85 221;  // variação suave
+  --brand-accent-rgb: 216 45 126; // cor de destaque (botões de IA)
+
+  --brand: rgb(var(--brand-rgb));
+  --brand-light: rgb(var(--brand-light-rgb));
+  --brand-soft: rgb(var(--brand-soft-rgb));
+  --brand-accent: rgb(var(--brand-accent-rgb));
+}
